@@ -13,9 +13,9 @@ this repository preserves snapshots of the zip code data with clear versioning.
 Zip code data for offices (事業所 / Jigyosho).
 
 *   URL: https://www.post.japanpost.jp/service/search/zipcode/download/office/zip/jigyosyo.zip
-*   Date: 2026-10-30
-*   Size: 775732
-*   SHA256: ccdf42dec94874a38d445e8a2eb27c2c749f696b062bd2d1d8634af019890507
+*   Date: 2026-11-30
+*   Size: 775156
+*   SHA256: cf2c6dbd0ed3248ece66f91f9e47489e6c2610d608cb664dabff1a301c8dd138
 
 
 ### ken_all.zip
@@ -23,18 +23,18 @@ Zip code data for offices (事業所 / Jigyosho).
 Zip code data for addresses in all prefectures (県 / Ken).
 
 *   URL: https://www.post.japanpost.jp/service/search/zipcode/download/kogaki/zip/ken_all.zip
-*   Date: 2026-10-30
-*   Size: 1694947
-*   SHA256: 206e441f07c1e5db07af280867ca18d5a310562ee1c487e2a0e559ddd801e892
+*   Date: 2026-11-30
+*   Size: 1694984
+*   SHA256: 01246a6c5f76dbb8b259f5df4c32c5f9392b6bf1257b8b3e68cc2be60b2fdc61
 
 ### utf_ken_all.zip
 
 The UTF-8 version of ken_all.zip.
 
 *   URL: https://www.post.japanpost.jp/service/search/zipcode/download/utf/zip/utf_ken_all.zip
-*   Date: 2026-10-30
-*   Size: 2033286
-*   SHA256: db92fcf624bb7280e6f51900aebe03adeafbd168796e59412dbc22a80abb85b9
+*   Date: 2026-11-30
+*   Size: 2033386
+*   SHA256: a091fca4727f031abdf17235f6835984de6e4a8f14b053e9c5424d6aa1108cf4
 
 ## Licenses
 
